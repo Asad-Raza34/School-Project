@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-slate-100 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+    }
+
+    input,
+    select,
+    textarea {
+        @apply border-slate-200 bg-white text-slate-900 shadow-sm transition focus:border-cyan-500 focus:ring-cyan-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100;
+    }
+
+    table {
+        @apply text-sm;
+    }
+
+    th {
+        @apply text-left text-xs font-semibold uppercase tracking-wide;
+    }
+}
+
+@layer components {
+    .sms-card {
+        @apply rounded-lg border border-white/70 bg-white/90 shadow-soft backdrop-blur dark:border-slate-800 dark:bg-slate-900/90;
+    }
+
+    .sms-panel {
+        @apply rounded-lg border border-slate-200 bg-white p-5 shadow-soft dark:border-slate-800 dark:bg-slate-900;
+    }
+
+    .sms-stat-card {
+        @apply rounded-lg border border-white/70 bg-white p-5 shadow-soft transition duration-200 hover:-translate-y-0.5 hover:shadow-glow dark:border-slate-800 dark:bg-slate-900;
+    }
+
+    .sms-btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 dark:bg-cyan-500 dark:text-slate-950 dark:hover:bg-cyan-400;
+    }
+
+    .sms-btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-md border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:border-cyan-200 hover:text-cyan-700 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-cyan-600 dark:hover:text-cyan-200;
+    }
+
+    .sms-badge {
+        @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold;
+    }
+
+    .sms-table {
+        @apply min-w-full divide-y divide-slate-200 overflow-hidden rounded-lg dark:divide-slate-800;
+    }
+
+    .sms-table thead {
+        @apply bg-slate-950 text-white dark:bg-slate-800;
+    }
+
+    .sms-table tbody {
+        @apply divide-y divide-slate-100 bg-white dark:divide-slate-800 dark:bg-slate-900;
+    }
+
+    .sms-table th,
+    .sms-table td {
+        @apply px-4 py-3;
+    }
+
+    .sms-table tbody tr {
+        @apply transition hover:bg-cyan-50/70 dark:hover:bg-slate-800/70;
+    }
+
+    .sms-empty {
+        @apply rounded-lg border border-dashed border-slate-300 bg-slate-50 p-8 text-center text-sm text-slate-500 dark:border-slate-700 dark:bg-slate-900/60 dark:text-slate-400;
+    }
+
+    .sms-alert-success {
+        @apply rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm font-medium text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-200;
+    }
+
+    .sms-alert-error {
+        @apply rounded-lg border border-rose-200 bg-rose-50 p-4 text-sm font-medium text-rose-800 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-200;
+    }
+}
+#black{
+    color: #000000;
+}
